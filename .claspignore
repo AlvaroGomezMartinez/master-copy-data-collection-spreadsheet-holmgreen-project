@@ -1,0 +1,7 @@
+# Ignore everything by default
+**
+
+# Allow only pushable files in rootDir (./src)
+!*.js
+!*.html
+!appsscript.json
